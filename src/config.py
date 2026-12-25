@@ -1,0 +1,9 @@
+TARGET_PATH = 'data/targets/cat.png'
+TILES_PATH = 'data/tiles'
+CELL_SIZE = 32
+OUTPUT_PATH = 'results/'
+N_TILES = 2000
+GRID_W = 40
+GRID_H = 27
+IMAGE_SIZE = (GRID_W * CELL_SIZE, GRID_H * CELL_SIZE)
+MODE = 'light'
